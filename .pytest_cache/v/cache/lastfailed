@@ -1,5 +1,6 @@
 {
   "test_a.py::test_answer": true,
   "b_test.py::testsquare": true,
-  "b_test.py::testequality": true
+  "b_test.py::testequality": true,
+  "calculator.py::testsubtract": true
 }

@@ -1,5 +1,10 @@
 [
   "b_test.py::testequality",
   "b_test.py::testsquare",
+  "calculator.py::test_divide",
+  "calculator.py::testadd",
+  "calculator.py::testdivide",
+  "calculator.py::testmultiply",
+  "calculator.py::testsubtract",
   "test_a.py::test_answer"
 ]
